@@ -16,14 +16,19 @@
     iframe {
       border: none;
       width: 100vw;
-      height: 100vh;
+      height: 100vh;   /* fallback untuk browser lama */
+      height: 100dvh;  /* dynamic viewport height - elak isu address bar mobile */
       display: block;
     }
   </style>
 </head>
 <body>
 
-  <iframe src="https://script.google.com/macros/s/AKfycbwvssIevwbvwmDrLZ87zo-dGbwMXEbuQ8Fw_YRUvDe3u9CDLc2DHAUmdIWNmdD1V1rt1g/exec"></iframe>
+  <iframe
+    src="https://script.google.com/macros/s/AKfycbwvssIevwbvwmDrLZ87zo-dGbwMXEbuQ8Fw_YRUvDe3u9CDLc2DHAUmdIWNmdD1V1rt1g/exec"
+    allow="autoplay; encrypted-media; clipboard-write"
+    title="MalDigital - Undangan Pernikahan Digital"
+  ></iframe>
 
 </body>
 </html>
